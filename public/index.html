@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café & Canela | Gourmet</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Café & Canela</div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#menu">Menú</a></li>
+            <li><a href="#pedido">Hacer Pedido</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <header id="inicio" class="hero">
+        <div class="hero-content fade-in">
+            <h1>Despierta tus sentidos</h1>
+            <p>El mejor café artesanal y repostería fina en un solo lugar.</p>
+            <a href="#menu" class="btn-main">Ver Carta</a>
+        </div>
+    </header>
+
+    <section id="menu" class="menu-section">
+        <h2 class="section-title">Nuestras Especialidades</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <img src="https://cdn7.kiwilimon.com/clasificacion/3560/3560.jpg" alt="Pastel">
+                <h3>Pastel de Café</h3>
+                <p>Suave bizcocho con crema de espresso.</p>
+                <span class="price">$45.00</span>
+            </div>
+            <div class="menu-item">
+                <img src="https://media.airedesantafe.com.ar/p/d6dd6a8a6ce6a9658f896e6fc8befe82/adjuntos/268/imagenes/003/654/0003654942/1200x675/smart/como-hacer-un-capuchino-perfecto-maquina.png" alt="Capuchino">
+                <h3>Capuchino Italiano</h3>
+                <p>Espuma perfecta con un toque de canela.</p>
+                <span class="price">$35.00</span>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1559622214-f8a9850965bb?q=80&w=500" alt="Cheesecake">
+                <h3>Cheesecake de Zarzamora</h3>
+                <p>Base crujiente y frutos frescos.</p>
+                <span class="price">$50.00</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="pedido" class="order-section">
+        <div class="form-container">
+            <h2>Realiza tu Pedido</h2>
+            <form action="/enviar-pedido" method="POST">
+                <input type="text" name="nombre_cliente" placeholder="Tu nombre completo" required>
+                <select name="id_platillo">
+                    <option value="1">Pastel de Café - $45</option>
+                    <option value="2">Capuchino - $35</option>
+                    <option value="3">Cheesecake - $50</option>
+                </select>
+                <button type="submit" class="btn-submit">Confirmar Orden</button>
+            </form>
+        </div>
+    </section>
+
+    <footer id="contacto">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p>📍 Av. Gourmet 123, Ciudad</p>
+                <p>📞 +52 123 456 7890</p>
+            </div>
+            <div class="footer-section">
+                <h3>Horarios</h3>
+                <p>Lun - Sáb: 8:00 AM - 9:00 PM</p>
+                <p>Dom: 9:00 AM - 4:00 PM</p>
+            </div>
+            <div class="footer-section">
+                <h3>Síguenos</h3>
+                <p>Facebook | Instagram | TikTok</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Café & Canela - Todos los derechos reservados.
+        </div>
+    </footer>
+
+</body>
+</html>
